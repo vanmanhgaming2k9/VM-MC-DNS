@@ -1,0 +1,14 @@
+Công Cụ Giảm Lag Cho DNS Và Đổi DNS Máy Siêu Nhanh Gọn Lẹ Nha!
+
+Mở File:VM-MC-DNS_Install dưới python .exe nha 
+B1: Chuột Phải Vô File [ VM-MC-DNS_Install ]
+B2: Ấn Chỗ Mở Bằng
+B3: Chọn App Có Tên Python
+
+Còn Nếu Không Được Thì Mở Cmd Và Chạy: pip install -r install.txt
+Và Sau đó Chạy file tool nha!
+
+Sau khi đã chạy file cài đặt này xong hết thì các lần sài sau anh em cứ chạy file tool không cần chạy lại file cài đặt này nha!
+còn lại thì cứ làm theo tool hướng dẫn nha!
+
+Công Cụ Do [ VM-MC Và @vanmanhgaming ] Phát Triển Nha Mong Mọi Người Ủng Hộ Mình Và  VM-MC Nha!
